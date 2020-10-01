@@ -4,6 +4,8 @@
 .gera gat fyrir tenginn<br>
 .láta lokið passa<br>
 .eiga við forritið<br>
+.gera gat í lokið<br>
+
 <br>**verkferli:** ég notaði tinkercad til að vinna þetta verkefni. ég notaði svo strærða rétt arduino model til að mæla boxið í kringum. svo gerði ég lokið með því að nota reglu stiku og notaði stærðina af boxinu.
 
 <a href="https://www.tinkercad.com/things/5jf46tSEqJD-arduino-uno-box/edit">arduino 3d módel</a>
@@ -17,7 +19,10 @@
 
 <img width="193" alt="gult lok" src="https://user-images.githubusercontent.com/70236384/92527855-41c7bc80-f217-11ea-9a56-0289cffc3abb.png">
 "FINAL PRODUCT"
+
 ![120415961_358949828591949_7665334580064784903_n](https://user-images.githubusercontent.com/70236384/94866800-8d910e80-042f-11eb-8994-8241bbc0d2ad.jpg)
+
 ![120719757_379985899828409_5344306404349832039_n](https://user-images.githubusercontent.com/70236384/94866833-9c77c100-042f-11eb-9507-e0ae3364bf4a.jpg)
+
 ![120664664_1043127342824916_7421219292735191750_n](https://user-images.githubusercontent.com/70236384/94866869-a5689280-042f-11eb-93f7-5724d094a713.jpg)
 
