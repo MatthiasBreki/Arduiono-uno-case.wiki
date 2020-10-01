@@ -3,7 +3,7 @@
 <br>.mæla kassan<br>
 .gera gat fyrir tenginn<br>
 .láta lokið passa<br>
-.eiga við forri<br>
+.eiga við forritið<br>
 <br>**verkferli:** ég notaði tinkercad til að vinna þetta verkefni. ég notaði svo strærða rétt arduino model til að mæla boxið í kringum. svo gerði ég lokið með því að nota reglu stiku og notaði stærðina af boxinu.
 
 <a href="https://www.tinkercad.com/things/5jf46tSEqJD-arduino-uno-box/edit">arduino 3d módel</a>
@@ -16,3 +16,5 @@
 
 
 <img width="193" alt="gult lok" src="https://user-images.githubusercontent.com/70236384/92527855-41c7bc80-f217-11ea-9a56-0289cffc3abb.png">
+"FINAL PRODUCT"
+
