@@ -8,8 +8,7 @@
 
 <br>**verkferli:** ég notaði tinkercad til að vinna þetta verkefni. ég notaði svo strærða rétt arduino model til að mæla boxið í kringum. svo gerði ég lokið með því að nota reglu stiku og notaði stærðina af boxinu.
 
-<a href="https://www.tinkercad.com/things/5jf46tSEqJD-arduino-uno-box/edit">arduino 3d módel</a>
-
+https://www.tinkercad.com/things/5jf46tSEqJD-arduino-uno-box/edit
 
 **myndir af boxinu**
 
